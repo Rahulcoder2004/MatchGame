@@ -1,0 +1,88 @@
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  font-family: 'roboto';
+}
+
+.bodyContainer {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-bg.png');
+  background-size: cover;
+  min-height: 100vh;
+  width: 100%;
+  padding-top: 3%;
+  padding-bottom: 3%;
+  padding-left: 10%;
+  padding-right: 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* justify-content: center; */
+}
+.matchImage {
+  width: 100%;
+  height: 250px;
+  border-radius: 5px;
+}
+.matchHeadItem-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 5px;
+  margin-bottom: 0px;
+}
+.imageListContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 60%;
+}
+.resultBannerContainer {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-score-card-lg-bg.png');
+  background-size: cover;
+  width: 40%;
+  border-radius: 10px;
+  margin-top: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-top: 40px;
+  height: 500px;
+}
+
+.trophyImage {
+  width: 200px;
+  margin-bottom: 10px;
+}
+.you-sco-text {
+  color: #ffffff;
+  font-size: 14px;
+}
+.scoreResult {
+  color: #ffffff;
+  font-weight: 600px;
+  font-size: 24px;
+  margin-bottom: 0px;
+}
+.resultButton {
+  background-color: #cf60c8;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 6px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-radius: 10px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+.resetImage {
+  width: 25px;
+  height: 25px;
+  margin-right: 10px;
+}

@@ -1,0 +1,39 @@
+.navContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 10%;
+  padding-right: 10%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: #2c0e3a;
+}
+.websiteLogoImage {
+  width: 150px;
+}
+.nav-content-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  list-style-type: none;
+}
+.s-text {
+  color: #ffffff;
+  font-size: 16px;
+  margin-right: 3px;
+}
+.scoreNum-text {
+  color: #fec653;
+  font-size: 16px;
+  margin-right: 20px;
+}
+.timerImage {
+  width: 20px;
+  height: 20px;
+  margin-right: 6px;
+}
+.timertext {
+  color: #fec653;
+  font-size: 18px;
+}

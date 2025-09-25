@@ -1,0 +1,15 @@
+.li-image-container {
+  margin-right: 10px;
+  margin-bottom: 10px;
+  border-radius: 3px;
+}
+.imageButton {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: transparent;
+}
+.thumbnailImage {
+  width: 120;
+  height: 100px;
+}

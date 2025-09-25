@@ -1,0 +1,21 @@
+.li-head-container {
+  margin-right: 15px;
+  list-style-type: none;
+}
+
+
+.headButton {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 18px;
+  color: #ffffff;
+  font-weight: 600;
+}
+.headButton.selected-head {
+  border-bottom: 2px solid #fec653; /* yellow underline */
+  font-weight: bold;
+  color: #fec653;
+}
